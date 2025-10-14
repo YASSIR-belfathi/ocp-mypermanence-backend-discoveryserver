@@ -11,7 +11,7 @@ import io.github.cdimascio.dotenv.Dotenv;
 public class DiscoveryServiceApplication {
 
 	public static void main(String[] args) {
-		Dotenv env = Dotenv.configure().directory("./").filename(".env").ignoreIfMissing().load();
+		Dotenv env = Dotenv.configure().directory("./discovery-service").filename(".env").ignoreIfMissing().load();
 
 		System.setProperty("HOST_NAME", env.get("HOST_NAME"));
 		System.setProperty("PORT", env.get("PORT"));
